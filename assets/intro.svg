@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 60" width="920" height="60">
+<title>AI and data analysis student • Python and JavaScript</title>
+<style>@keyframes reveal{from{width:0}to{width:814px}}#line{animation:reveal 2.4s steps(52,end) both}@media(prefers-reduced-motion:reduce){#line{animation:none}}</style>
+<rect width="920" height="60" rx="9" fill="#100f1c"/>
+<clipPath id="window"><rect id="line" x="55" width="814" height="60"/></clipPath>
+<g font-family="monospace" font-size="24" font-weight="bold"><text x="17" y="38" fill="#50efff">&gt;</text><text x="55" y="38" clip-path="url(#window)" fill="#c6adff">AI &amp; Data Analysis Student   /   Python + JavaScript</text></g>
+</svg>

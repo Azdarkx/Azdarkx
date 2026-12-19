@@ -1,0 +1,39 @@
+name: Profile activity
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/activity.yml', '.github/activity.py']
+  schedule:
+    - cron: '37 5 * * 1'
+permissions:
+  contents: write
+jobs:
+  update:
+    if: github.repository == 'Azdarkx/Azdarkx'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: Azdarkx
+          outputs: |
+            assets/snake.svg?color_snake=#00dbea&color_dots=#252338,#463478,#7046b4,#9955ed,#d1adff
+      - name: Read public statistics
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api users/Azdarkx | python3 .github/activity.py
+      - name: Publish activity
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add README.md assets/snake.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh profile activity'
+          gh auth setup-git
+          git push origin HEAD:main
