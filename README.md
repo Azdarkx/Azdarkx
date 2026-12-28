@@ -19,7 +19,7 @@ I’m training in AI and data analysis. I like building tools that turn raw data
 ## GitHub activity
 
 <!-- activity -->
-[7 public repositories](https://github.com/Azdarkx?tab=repositories) · [Followers · 1](https://github.com/Azdarkx?tab=followers)
+[8 public repositories](https://github.com/Azdarkx?tab=repositories) · [Followers · 1](https://github.com/Azdarkx?tab=followers)
 
 ![Snake tracing my GitHub contribution graph](assets/snake.svg)
 <!-- /activity -->
